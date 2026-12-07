@@ -1,5 +1,4 @@
 # PRAKTIKUM TANGGAL 15 OKTOBER
-
 import math
 
 def f(x):
