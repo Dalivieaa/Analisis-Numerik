@@ -1,5 +1,5 @@
 # PRAKTIKUM TANGGAL 15 OKTOBER
-
+a
 import math
 
 def f(x):
